@@ -1,0 +1,67 @@
+# Python
+*.py[cod]
+*$py.class
+*.so
+__pycache__/
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Django
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+/media
+/staticfiles
+/static
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Zappa
+*.zip
+zappa_settings.json.backup
+
+# AWS
+*.pem
+.aws/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Misc
+*.bak
+*.tmp
+*.temp
+
+db.sqlite3
+API_EXAMPLES.md
+COMANDOS_AWS.md
+QUICKSTART.md
+RESUMEN_PROYECTO.md
+README.md
+zappa_settings.json
+
